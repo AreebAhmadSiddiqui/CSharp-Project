@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Areeb.Siddiqui\\OneDrive - Shell\\Desktop\\C# Learning\\TestForm\\TestForm.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Areeb.Siddiqui\\OneDrive - Shell\\Desktop\\C# Learning\\TestForm\\TestForm.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Areeb.Siddiqui\\OneDrive - Shell\\Desktop\\C# Learning\\TestForm\\TestForm.csproj",
+        "projectName": "TestForm",
+        "projectPath": "C:\\Users\\Areeb.Siddiqui\\OneDrive - Shell\\Desktop\\C# Learning\\TestForm\\TestForm.csproj",
+        "packagesPath": "C:\\Users\\Areeb.Siddiqui\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Areeb.Siddiqui\\OneDrive - Shell\\Desktop\\C# Learning\\TestForm\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Areeb.Siddiqui\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0-windows7.0": {
+            "targetAlias": "net6.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0-windows7.0": {
+          "targetAlias": "net6.0-windows",
+          "dependencies": {
+            "Microsoft.Data.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.321\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
